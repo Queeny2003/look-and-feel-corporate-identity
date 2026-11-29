@@ -5,6 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Open en rechtenvrije iconenset voor Nederlandse gemeentelijke websites. 250 iconen in vier varianten.">
     <title>Iconen</title>
+    <!-- Gezamenlijke stylesheet -->
+    <link rel="stylesheet" href="https://sophieediepenmaat.github.io/look-and-feel-styleguide/styleguide.css">
+    <!-- Eigen CSS -->
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/header.css">
+    <link rel="stylesheet" href="styles/footer.css">
+    <link rel="stylesheet" href="styles/iconen.css">
 </head>
 <body>
     <header>
@@ -23,7 +30,7 @@
     </header> 
 
     <main id="inhoud">
-        <h1>maak eenvoudig gebruik van onze rechtenvrije <em>iconen</em></h1>
+        <h1>Maak eenvoudig gebruik van onze rechtenvrije <em>iconen</em></h1>
 
           <!-- Zoeken -->
         <search>
@@ -35,17 +42,8 @@
         </search>
 
           <!-- Variant kiezen: de CSS laat de juiste plaatjes zien -->
-        <fieldset class="variant-keuze">
         <fieldset>
           <legend>Variant</legend>
-          <label class="label-filter">
-            <input type="radio" name="variant" value="regular" id="variant_regular" checked>Regular</label>
-          <label class="label-filter">
-            <input type="radio" name="variant" value="line" id="variant_line">Line</label>
-          <label class="label-filter">
-            <input type="radio" name="variant" value="fill" id="variant_fill">Fill</label>
-          <label class="label-filter">
-            <input type="radio" name="variant" value="diapositive" id="variant_diapositive">Diapositive</label>
           <input type="radio" name="variant" id="variant-line" checked>
           <label for="variant-line">Line</label>
           <input type="radio" name="variant" id="variant-fill">
@@ -68,52 +66,67 @@
           </nav>
 
           <section>
-            <h2>iconen</h2>
+            <h2>Iconen</h2>
             <ul class="iconen-grid">
               <li>
                 <img src="https://raw.githubusercontent.com/OpenGemeenten/Iconenset/refs/heads/master/Svg/Line/BijzondereBijstand.svg" alt="" width="48" height="48">
+                <a href="bijzondere-bijstand-icoon.html">Bijzondere bijstand</a>
               </li>
               <li>
                 <img src="https://raw.githubusercontent.com/OpenGemeenten/Iconenset/refs/heads/master/Svg/Line/Computer.svg" alt="" width="48" height="48">
+                <a href="">Computer</a>
               </li>
               <li>
                 <img src="https://raw.githubusercontent.com/OpenGemeenten/Iconenset/refs/heads/master/Svg/Line/Eenzaamheid.svg" alt="" width="48" height="48">
+                <a href="">Eenzaamheid</a>
               </li>
               <li>
                 <img src="https://raw.githubusercontent.com/OpenGemeenten/Iconenset/refs/heads/master/Svg/Line/F1.svg" alt="" width="48" height="48">
+                <a href="">F1</a>
               </li>
               <li>
                 <img src="https://raw.githubusercontent.com/OpenGemeenten/Iconenset/refs/heads/master/Svg/Line/Chat.svg" alt="" width="48" height="48">
+                <a href="">Chat</a>
               </li>
               <li>
                 <img src="https://raw.githubusercontent.com/OpenGemeenten/Iconenset/refs/heads/master/Svg/Line/Geboorte.svg" alt="" width="48" height="48">
+                <a href="">Geboorte</a>
               </li>
               <li>
                 <img src="https://raw.githubusercontent.com/OpenGemeenten/Iconenset/refs/heads/master/Svg/Line/Hond.svg" alt="" width="48" height="48">
+                <a href="">Hond</a>
               </li>
               <li>
                 <img src="https://raw.githubusercontent.com/OpenGemeenten/Iconenset/refs/heads/master/Svg/Line/Museum.svg" alt="" width="48" height="48">
+                <a href="">Museum</a>
               </li>
               <li>
                 <img src="https://raw.githubusercontent.com/OpenGemeenten/Iconenset/refs/heads/master/Svg/Line/Overlijden.svg" alt="" width="48" height="48">
+                <a href="">Overlijden</a>
               </li>
               <li>
                 <img src="https://raw.githubusercontent.com/OpenGemeenten/Iconenset/refs/heads/master/Svg/Line/Prijskaartje.svg" alt="" width="48" height="48">
+                <a href="">Prijskaartje</a>
               </li>
               <li>
                 <img src="https://raw.githubusercontent.com/OpenGemeenten/Iconenset/refs/heads/master/Svg/Line/Plattegrond.svg" alt="" width="48" height="48">
+                <a href="">Plattegrond</a>
               </li>
               <li>
                 <img src="https://raw.githubusercontent.com/OpenGemeenten/Iconenset/refs/heads/master/Svg/Line/OnderwijsHoger.svg" alt="" width="48" height="48">
+                <a href="">Onderwiijs Hoger</a>
               </li> 
               <li>
                 <img src="https://raw.githubusercontent.com/OpenGemeenten/Iconenset/refs/heads/master/Svg/Line/Sinterklaas.svg" alt="" width="48" height="48">
+                <a href="">Sinterklaas</a>
               </li>
               <li>
                 <img src="https://raw.githubusercontent.com/OpenGemeenten/Iconenset/refs/heads/master/Svg/Line/TrouwenEnGeregistreerdPartnerschap.svg" alt="" width="48" height="48">
+                <a href="">Trouwen En Geregistreerd Partnerschap</a>
               </li>
               <li>
                 <img src="https://raw.githubusercontent.com/OpenGemeenten/Iconenset/refs/heads/master/Svg/Line/Rijbewijs.svg" alt="" width="48" height="48">
+                <a href="">Rijbewijs</a>
               </li>
             </ul>
           </section>
@@ -152,7 +165,7 @@
       <div class="footer-teksten">
         <div>
           <h2>Over de iconen</h2>
-          <p>Deze set is een initiatief van OpenGemeenten en wordt doorlopend aangevuld door gemeenten en overheidsinstanties. Mis je een icoon? Stuur een omschrijving naar <a href="mailto:martijn@opengemeenten.nl">martijn@opengemeenten.nl</a></p>
+          <p>Deze set is een initiatief van OpenGemeenten en wordt doorlopend aangevuld door gemeenten en overheidsinstanties. Mis je een icoon? Stuur een omschrijving naar <a href="mailto:hallo@opengemeenten.nl">hallo@opengemeenten.nl</a></p>
         </div>
 
         <div>
@@ -169,7 +182,7 @@
           <ul>
             <li><a href="https://www.opengemeenten.nl/">opengemeenten.nl</a></li>
             <li><a href="https://www.opengemeenten.nl/contact">contact</a></li>
-            <li><a href="https://www.gemeenteniconen.nl/rechtenvrij">Rechtenvrij (CC0)</a></li>
+            <li><a href="rechtenvrij.html">Rechtenvrij (CC0)</a></li>
           </ul>
         </div>
       </div>
