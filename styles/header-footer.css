@@ -1,114 +1,135 @@
-
-/* ===== Header en menu ===== */
+/* De header */ 
 header {
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 12px;
-  padding: 12px 16px;
-}
-
-/* Logo */
-.logo-knop img {
-  height: 64px;
-  width: auto;
-}
-
-/* Navigatiemenu */
-header nav ul {
-  display: flex;
   flex-wrap: wrap;
-  justify-content: center;
-  gap: 8px;
-  list-style: none;
-}
-
-/* Paarse knoppen in het menu */
-header nav a {
-  display: block;
-  padding: 12px 16px;
-  background-color: var(--accent-color);
-  color: var(--background);
-  text-decoration: none;
-  border-radius: 4px;
-}
-
-/* Hover en actieve pagina */
-header nav a:hover,
-header nav a.actief {
-  background-color: var(--paars-donker);
-}
-
-/* ===== Footer ===== */
-footer {
-  display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  margin-top: 32px;
-  padding: 24px 16px;
-  background-color: var(--paars);
-  color: var(--wit);
+  padding: 16px;
+  border-bottom: 2px solid var(--accent-color-lighter);
 }
 
-.footer-teksten {
-  flex: 1;
+/* Logo */ 
+.logo-knop img {
+  display: block;
+  width: 160px;
+}
+
+/* Het menu */ 
+header nav {
+  width: 100%;
+}
+
+header nav ul {
   display: flex;
-  flex-direction: column;
-  gap: 24px;
-}
-
-footer h2 {
-  font-size: 1.1rem;
-  margin-bottom: 8px;
-}
-
-footer a {
-  color: var(--wit);
-}
-
-footer ul {
+  flex-wrap: wrap;
+  gap: 8px 20px;
   list-style: none;
+  margin: 0;
+  padding: 0;
 }
 
-footer li a {
+header nav li {
+  margin-bottom: 0;
+}
+
+/* De links in de header */ 
+header nav a {
   display: inline-block;
   padding: 8px 0;
+  color: var(--primary-text);
+  text-decoration: none;
+  font-weight: bold;
 }
 
-footer img {
-  width: 60px;
+header nav a:hover {
+  color: var(--accent-color);
+  text-decoration: underline;
 }
 
-/* ===== Vanaf tablet (700px) ===== */
-@media (min-width: 700px) {
+header nav a.actief {
+  color: var(--accent-color);
+  text-decoration: underline;
+}
+
+/* Grote schermen */ 
+@media (min-width: 768px) {
   header {
-    flex-direction: row;
-    justify-content: space-between;
     padding: 16px 32px;
   }
 
-  .logo-knop img {
-    height: 80px;
-  }
-
-  footer {
-    padding: 32px;
-  }
-
-  footer img {
-    width: 100px;
+  header nav {
+    width: auto;
   }
 }
 
-/* ===== Vanaf desktop (1000px) ===== */
-@media (min-width: 1000px) {
-  .footer-teksten {
-    flex-direction: row;
-    gap: 48px;
+/* Footer */ 
+footer {
+  margin-top: 40px;
+  padding: 32px 16px;
+  background-color: var(--accent-color);
+  color: white;
+}
+
+footer h2 {
+  font-size: var(--font-size-h3);
+}
+
+/* De drie blokken in de footer */ 
+.footer-teksten {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Lijsten en links */ 
+footer ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+footer a {
+  color: white;
+}
+
+footer a:hover {
+  color: white;
+  text-decoration: none;
+}
+
+footer a:focus-visible {
+  outline-color: white;
+}
+
+/* Github-logo */ 
+footer > a {
+  display: block;
+  max-width: 1100px;
+  margin: 24px auto 0;
+}
+
+footer > a img {
+  display: block;
+  width: 40px;
+}
+
+/* Grote schermen */ 
+@media (min-width: 768px) {
+  footer {
+    padding: 48px 32px;
   }
 
-  .footer-teksten div {
+  .footer-teksten {
+    flex-direction: row;
+  }
+
+  .footer-teksten > div {
     flex: 1;
   }
 }
+
+
+

@@ -20,6 +20,16 @@ article {
   margin-top: 32px;
 }
 
+/* De knop-link */
+.knop {
+  display: inline-block;
+  margin-bottom: 16px;
+  padding: 10px 16px;
+  border-radius: 3px;
+  background-color: var(--accent-color);
+  color: white;
+  text-decoration: none;
+}
 
 /* ===== Iconen en illustraties op de homepage ===== */
 .iconen-grid,
