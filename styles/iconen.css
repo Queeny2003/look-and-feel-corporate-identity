@@ -135,13 +135,19 @@ main:has(#variant-fill:checked) .icoon-fill {
   margin-top: 24px;
 }
 
+/* Categoriemenu */
 .categorie-menu ul {
   max-width: 320px;
   margin-top: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
   list-style: none;
   background-color: var(--wit);
   border: 2px solid var(--paars);
   border-radius: 4px;
+  margin: 24px 0;
+  padding: 0;
 }
 
 .categorie-menu li a {
@@ -149,10 +155,18 @@ main:has(#variant-fill:checked) .icoon-fill {
   padding: 12px 16px;
   color: var(--paars-donker);
   text-decoration: none;
+.categorie-menu li {
+  margin-bottom: 0;
 }
 
 .categorie-menu li a:hover {
   background-color: var(--paars-licht);
+.categorie-menu a {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 20px;
+  background-color: var(--accent-color-lighter);
+  text-decoration: none;
 }
 
 /* ===== Icoonraster ===== */
