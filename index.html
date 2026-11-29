@@ -5,6 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Open en rechtenvrije Iconenset voor Nederlandse gemeentelijke websites. 250 iconen in vier varianten.">
     <title>Homepage</title>
+    <!-- Gezamenlijke stylesheet -->
+    <link rel="stylesheet" href="https://sophieediepenmaat.github.io/look-and-feel-styleguide/styleguide.css">
+    <!-- Eigen CSS -->
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/header.css">
+    <link rel="stylesheet" href="styles/footer.css">
+    <link rel="stylesheet" href="styles/home-pagina.css">
 </head>
 <body>
    
@@ -24,15 +31,14 @@
     </header> 
     
 <main id="inhoud">
-    <h1>Een iconenset, <em>open en rechtenvrij,</em> voor elke gemeenteelijke website</h1>
-    <p>Ontwikkeld door Opengemeenten een gemeente Veenendaal. Bedoeld voor toptaken, formulieren en navigatie op overheidssites, in vier varianten zodat het altijd past bij jouw ontwerp.</p>
+    <h1>Een iconenset, <em>open en rechtenvrij,</em> voor elke gemeentelijke website</h1>
+    <p class="intro">Ontwikkeld door Opengemeenten en gemeente Veenendaal. Bedoeld voor toptaken, formulieren en navigatie op overheidssites, in vier varianten zodat het altijd past bij jouw ontwerp.</p>
 
     <section class="kaarten-sectie">
         <h2>Ontdek onze collectie</h2>
-        <article>
-            <h2>Open source iconenset</h2>
-            <p>Duidelijke iconen helpen bezoekers van gemeentelijke websites om sneller bij de juiste informatie te komen. Daarom onwikkelde Opengemeenten deze iconenset, maak er gebruik van.</p>
-            <a href="iconen.html">Bekijk de iconen</a>
+        <article class="kaart kaart-iconen">
+            <h3>Open source iconenset</h3>
+            <p>Duidelijke iconen helpen bezoekers van gemeentelijke websites om sneller bij de juiste informatie te komen. Daarom ontwikkelde Opengemeenten deze iconenset, maak er gebruik van.</p>
             <a href="iconen.html" class="knop">Bekijk de iconen</a>
             <ul class="iconen-grid">
                 <li>
@@ -53,10 +59,9 @@
             </ul>
         </article>
 
-        <article>
-            <h2>Rechtenvrije illustraties</h2>
+        <article class="kaart kaart-illustraties">
+            <h3>Rechtenvrije illustraties</h3>
             <p>Samen werken aan visueel aantrekkelijke en toegankelijke overheidscommunicatie.</p>
-            <a href="illustraties.html">Bekijk de illustraties</a>
             <a href="illustraties.html" class="knop">Bekijk de illustraties</a>
             <ul class="illustraties-grid">
                 <li>
@@ -78,18 +83,31 @@
         </article>
     </section>
 
-    <dl>
-        <dt>Iconen</dt>
-        <dd>250</dd>
+    <dl class="cijfers">
+        <div>
+            <dt>Iconen</dt>
+            <dd>250</dd>
+        </div>
 
-        <dt>Varianten</dt>
-        <dd>4</dd>
+        <div>
+            <dt>Iconen</dt>
+            <dd>250</dd>
+        </div>
 
-        <dt>Vector formaat</dt>
-        <dd>SVG</dd>
+        <div>
+            <dt>Varianten</dt>
+            <dd>4</dd>
+        </div>
 
-        <dt>Publiek domein</dt>
-        <dd>CC0</dd>
+        <div>
+            <dt>Vector formaat</dt>
+            <dd>SVG</dd>
+        </div>
+        
+        <div>
+            <dt>Publiek domein</dt>
+            <dd>CC0</dd>
+        </div>
     </dl>
 </main>
 
@@ -115,7 +133,7 @@
       <ul>
         <li><a href="https://www.opengemeenten.nl/">opengemeenten.nl</a></li>
         <li><a href="https://www.opengemeenten.nl/contact">contact</a></li>
-        <li><a href="https://www.gemeenteniconen.nl/rechtenvrij">Rechtenvrij (CC0)</a></li>
+        <li><a href="rechtenvrij.html">Rechtenvrij (CC0)</a></li>
       </ul>
     </div>
   </div>
