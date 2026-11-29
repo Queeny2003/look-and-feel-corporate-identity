@@ -30,6 +30,9 @@ img {
 }
 
 p {
+/* Leesbare regels */
+p,
+li {
   max-width: 65ch;
   text-align: left;
 }
