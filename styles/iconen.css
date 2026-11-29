@@ -36,6 +36,8 @@ form[role="search"] button:hover {
 
 /* ===== Variant-keuze ===== */
 .variant-keuze {
+/* Varianten kiezen als knoppen */
+fieldset {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
@@ -50,6 +52,7 @@ form[role="search"] button:hover {
 
 /* Radio's verbergen */
 .variant-keuze input {
+fieldset input[type="radio"] {
   position: absolute;
   opacity: 0;
 }
@@ -67,6 +70,10 @@ form[role="search"] button:hover {
 .variant-keuze label:hover {
   background-color: var(--paars-licht);
   color: var(--paars-donker);
+fieldset label {
+  padding: 8px 16px;
+  border: 2px solid var(--accent-color);
+  border-radius: 3px;
 }
 
 /* Gekozen variant */
@@ -75,16 +82,24 @@ form[role="search"] button:hover {
   border-color: var(--paars-donker);
   color: var(--wit);
   font-weight: bold;
+fieldset label:hover {
+  background-color: var(--accent-color-lighter);
 }
 
 .variant-keuze input:checked + label::before {
   content: "✓ ";
+fieldset input:checked + label {
+  background-color: var(--accent-color);
+  color: white;
 }
 
 /* Zichtbare focus voor toetsenbord */
 .variant-keuze input:focus-visible + label {
   outline: 3px solid var(--paars-donker);
   outline-offset: 2px;
+fieldset input:focus-visible + label {
+  outline: 2px solid var(--accent-color);
+  outline-offset: 3px;
 }
 
 /* ===== Variant wisselen ===== */
@@ -92,6 +107,10 @@ form[role="search"] button:hover {
 .icon-grid .fill,
 .icon-grid .regular,
 .icon-grid .diapositive {
+/* Varianten wisselen */
+.icoon-fill,
+.icoon-regular,
+.icoon-diapositive {
   display: none;
 }
 
@@ -99,6 +118,7 @@ form[role="search"] button:hover {
 main:has(#variant-fill:checked) .line,
 main:has(#variant-regular:checked) .line,
 main:has(#variant-diapositive:checked) .line {
+main:has(#variant-fill:checked) .icoon-line {
   display: none;
 }
 
@@ -106,6 +126,7 @@ main:has(#variant-diapositive:checked) .line {
 main:has(#variant-fill:checked) .fill,
 main:has(#variant-regular:checked) .regular,
 main:has(#variant-diapositive:checked) .diapositive {
+main:has(#variant-fill:checked) .icoon-fill {
   display: block;
 }
 
