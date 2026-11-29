@@ -17,6 +17,9 @@ Bij het ontwerp heb ik rekening gehouden met de kleuren, typografie en uitstrali
 
 <!-- Voeg een mooie poster visual toe 📸 -->
 
+
+
+
 Live website:
 https://queeny2003.github.io/look-and-feel-corporate-identity/
 
